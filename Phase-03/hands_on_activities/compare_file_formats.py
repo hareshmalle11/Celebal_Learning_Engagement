@@ -12,9 +12,9 @@ CSV_FILE = (
     / "Phase-02"
     / "hands_on_activities"
     / "rest_api"
-    / "posts.csv"
+    / "weather.csv"
 )
-PARQUET_FILE = ACTIVITY_DIR / "posts.parquet"
+PARQUET_FILE = ACTIVITY_DIR / "weather.parquet"
 REPEATS = 30
 
 
@@ -47,12 +47,15 @@ def main():
 
     csv_size = CSV_FILE.stat().st_size
     parquet_size = PARQUET_FILE.stat().st_size
-    size_reduction = (1 - parquet_size / csv_size) * 100
+    size_difference = abs(parquet_size - csv_size) / csv_size * 100
 
     print(f"Rows: {len(csv_data)}")
     print(f"CSV size: {csv_size:,} bytes")
     print(f"Parquet size: {parquet_size:,} bytes")
-    print(f"Parquet size reduction: {size_reduction:.1f}%")
+    if parquet_size <= csv_size:
+        print(f"Parquet size reduction: {size_difference:.1f}%")
+    else:
+        print(f"Parquet size increase: {size_difference:.1f}%")
     print(f"CSV median read time: {csv_read_time * 1000:.3f} ms")
     print(f"Parquet median read time: {parquet_read_time * 1000:.3f} ms")
     print(f"Parquet file: {PARQUET_FILE}")

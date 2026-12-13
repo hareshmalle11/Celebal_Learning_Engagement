@@ -49,7 +49,8 @@ Phase 2 focused on Python programming and building a weather data pipeline.
 - Created and activated a Python virtual environment
 - Used NumPy and Pandas for data processing
 - Read and wrote CSV, JSON, and Parquet files
-- Called REST APIs and handled API and timeout errors
+- Fetched hourly Hyderabad weather data from the Open-Meteo REST API and saved it to CSV
+- Handled API and timeout errors
 - Added file and console logging with Python's `logging` module
 - Used SQLite to store and update processed records
 
@@ -77,14 +78,15 @@ lakehouse architecture.
 
 ### Hands-On Work
 
-- Compared CSV and Parquet file sizes and Pandas read times using REST API data
-- Converted the posts dataset to Parquet and verified that the data was preserved
+- Compared CSV and Parquet file sizes and Pandas read times using hourly weather data
+- Converted the weather dataset to Parquet and verified that the data was preserved
 - Documented the results and insights from the file-format comparison
 - Reviewed lakehouse architecture and summarized its main components
 
 ### Mini-Project
 
-- Built a small file-format comparison using the REST API posts dataset
-- Converted the CSV data to compressed Parquet and checked the converted data
+- Built a small file-format comparison using the Hyderabad hourly weather dataset
+- Converted the weather CSV data to compressed Parquet and checked the converted data
 - Measured and compared file sizes and median read times, then documented the findings
-- See the [comparison report](./Phase-03/hands_on_activities/file_format_comparison.md), [benchmark script](./Phase-03/hands_on_activities/compare_file_formats.py), and [Parquet output](./Phase-03/hands_on_activities/posts.parquet)
+- For this small sample, Parquet was larger and slower to read than CSV
+- See the [weather CSV](./Phase-02/hands_on_activities/rest_api/weather.csv), [comparison report](./Phase-03/hands_on_activities/file_format_comparison.md), [benchmark script](./Phase-03/hands_on_activities/compare_file_formats.py), and [Parquet output](./Phase-03/hands_on_activities/weather.parquet)
