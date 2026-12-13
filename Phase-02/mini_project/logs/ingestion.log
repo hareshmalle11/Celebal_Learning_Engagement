@@ -1,0 +1,8 @@
+2026-12-13 12:41:04,591 - INFO - ========== PIPELINE EXECUTION STARTED ==========
+2026-12-13 12:41:04,591 - INFO - Starting API data extraction
+2026-12-13 12:41:05,369 - INFO - Successfully fetched API data
+2026-12-13 12:41:05,370 - INFO - Starting data transformation
+2026-12-13 12:41:05,376 - INFO - Transformation completed. Records: 24
+2026-12-13 12:41:05,391 - INFO - Successfully loaded 24 records into SQLite
+2026-12-13 12:41:05,392 - INFO - Database connection closed
+2026-12-13 12:41:05,392 - INFO - ========== PIPELINE EXECUTION SUCCESSFUL ==========
