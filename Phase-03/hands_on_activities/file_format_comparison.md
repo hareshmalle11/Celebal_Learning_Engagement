@@ -27,11 +27,3 @@ For this 24-row snapshot, Parquet was **343.4% larger** than CSV and took about
   by machine and cache state. Treat these numbers as a measurement of this
   particular CSV snapshot, not as a general performance guarantee.
 
-## How to reproduce
-
-Run `python Phase-03/hands_on_activities/compare_file_formats.py` from the
-repository root. The script reads
-`Phase-02/hands_on_activities/rest_api/weather.csv`, writes
-`Phase-03/hands_on_activities/weather.parquet`, verifies that the data matches,
-and reports the current file sizes and median read times. Each timing is the
-median of 30 reads after three warm-up reads.
